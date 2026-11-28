@@ -18,7 +18,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // console.log(user);
 // ========= Type Inference =========
 // let a = 12; -------> Automatic detects the type
-// =========== Type Annotations ========
+// =========== Type Annotations =======
 // let a: number = 12;
 // =============== Interfaces ===========
 // interface User {
@@ -67,15 +67,18 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // }
 // function abcd(obj: Admin) {
 // }
-// ================== Classes and Objects ==============
+// ================== Classes and Objects ==================
 class Car {
-    name;
-    price;
-    constructor(name, price) {
+    name = "";
+    color = "";
+    constructor(name, color) {
         this.name = name;
-        this.price = price;
+        this.color = color;
+    }
+    getCarDetails() {
+        console.log("Name: ", this.name, " | ", "Color: ", this.color);
     }
 }
-let c1 = new Car("BMW", 2023432);
-console.log(c1);
+const c1 = new Car("BMW", "Black");
+c1.getCarDetails();
 //# sourceMappingURL=app.js.map

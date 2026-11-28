@@ -28,7 +28,7 @@
 
 // let a = 12; -------> Automatic detects the type
 
-// =========== Type Annotations ========
+// =========== Type Annotations =======
 
 // let a: number = 12;
 
@@ -104,14 +104,22 @@
 // function abcd(obj: Admin) {
 // }
 
-// ================== Classes and Objects ==============
+// ================== Classes and Objects ==================
 
 class Car {
-    constructor(public name: string, public price: number){
+    private name = "";
+    private color = "";
 
+    constructor(name: string, color: string){
+        this.name = name;
+        this.color = color;
+    }
+
+    public getCarDetails(){
+        console.log("Name: ", this.name, " | ", "Color: ", this.color);
     }
 }
 
-let c1 = new Car("BMW", 2023432);
+const c1 = new Car("BMW", "Black");
 
-console.log(c1);
+c1.getCarDetails();
