@@ -118,6 +118,12 @@ class Car {
     }
 }
 
+class Library {
+    static version = 1.0;
+}
+
+Library.version;
+
 let c1 = new Car("hey");
 
 c1.name = "kaif";
