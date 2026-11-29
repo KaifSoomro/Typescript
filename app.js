@@ -69,9 +69,11 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // }
 // ================== Classes and Objects ==================
 class Car {
-    name = "";
-    color = "";
-    constructor(name, color) {
+    company;
+    name;
+    color;
+    constructor(company, name, color) {
+        this.company = company;
         this.name = name;
         this.color = color;
     }
@@ -79,6 +81,13 @@ class Car {
         console.log("Name: ", this.name, " | ", "Color: ", this.color);
     }
 }
-const c1 = new Car("BMW", "Black");
-c1.getCarDetails();
+class Truck extends Car {
+    constructor(company, name, color) {
+        super(company, name, color);
+    }
+}
+// const c1 = new Car("BMW", "Black");
+const truck = new Truck("Ford", "Truck", "Red");
+truck.getCarDetails();
+// c1.getCarDetails();
 //# sourceMappingURL=app.js.map

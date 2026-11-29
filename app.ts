@@ -107,19 +107,27 @@
 // ================== Classes and Objects ==================
 
 class Car {
-    private name = "";
-    private color = "";
-
-    constructor(name: string, color: string){
-        this.name = name;
-        this.color = color;
-    }
+    constructor(private company: string, public name: string, public color: string){}
 
     public getCarDetails(){
         console.log("Name: ", this.name, " | ", "Color: ", this.color);
     }
 }
 
-const c1 = new Car("BMW", "Black");
+class Truck extends Car {
+    constructor(company: string, name: string, color: string){
+        super(company, name, color);
+    }
 
-c1.getCarDetails();
+    public getCarDetails(): void {
+      
+    }
+}
+
+// const c1 = new Car("BMW", "Black");
+
+const truck = new Truck("Ford","Truck", "Red");
+
+truck.getCarDetails();
+
+// c1.getCarDetails();
