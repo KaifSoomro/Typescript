@@ -150,7 +150,6 @@
 // register("Kaif", 22, "male");
 // register("Jobhiho", 18);
 
-
 // =================== Rest Parameters ================
 
 // ... rest
@@ -161,9 +160,20 @@
 
 // allFriends("Basit", "Shayan", "Ali", "Ahmed", "Afnan", "Murtaza");
 
-
 // function showAll(...arr: any[]){
 //     console.log(arr);
 // }
 
 // showAll("Orange", 200232, true);
+
+// ================ Generics Function ==============
+
+function sum<T>(a: T, b: number) {
+  if (typeof a === "number" && typeof b === "number") {
+    console.log("Sum of", a, "and", b, "is: ", a + b);
+  } else {
+    console.log("First argument must be a number: ", a);
+  }
+}
+
+sum<string>("kaif", 20);

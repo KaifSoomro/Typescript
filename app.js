@@ -107,8 +107,18 @@ Object.defineProperty(exports, "__esModule", { value: true });
 //     console.log(arr);
 // }
 // allFriends("Basit", "Shayan", "Ali", "Ahmed", "Afnan", "Murtaza");
-function showAll(...arr) {
-    console.log(arr);
+// function showAll(...arr: any[]){
+//     console.log(arr);
+// }
+// showAll("Orange", 200232, true);
+// ================ Generics Function ==============
+function sum(a, b) {
+    if (typeof a === "number" && typeof b === "number") {
+        console.log("Sum of", a, "and", b, "is: ", a + b);
+    }
+    else {
+        console.log("First argument must be a number: ", a);
+    }
 }
-showAll("Orange", 200232, true);
+sum("kaif", 20);
 //# sourceMappingURL=app.js.map
