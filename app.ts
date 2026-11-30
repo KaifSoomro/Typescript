@@ -106,27 +106,26 @@
 
 // ================== Classes and Objects ==================
 
-class Car {
-    constructor(public _name: string){}
+// class Car {
+//     constructor(public _name: string){}
 
-    get name(){
-        return this._name;
-    }
+//     get name(){
+//         return this._name;
+//     }
 
-    set name(value: string){
-        this._name = value;
-    }
+//     set name(value: string){
+//         this._name = value;
+//     }
+// }
+
+// let c1 = new Car("hey");
+
+// ================= Abstraction =============
+
+class Payment {
+    constructor(protected amount: number, private account: number) {}
 }
 
-class Library {
-    static version = 1.0;
+class Jazzcash extends Payment {
+    
 }
-
-Library.version;
-
-let c1 = new Car("hey");
-
-c1.name = "kaif";
-
-console.log(c1.name)
-
