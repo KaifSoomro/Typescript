@@ -139,13 +139,31 @@
 
 // ================= Optional and Default parameters =============
 
-function register(
-  username: string,
-  age: number,
-  gender: string = "Not to be Disclosed.",
-) {
-  console.log(username, age, gender);
-}
+// function register(
+//   username: string,
+//   age: number,
+//   gender: string = "Not to be Disclosed.",
+// ) {
+//   console.log(username, age, gender);
+// }
 
-register("Kaif", 22, "male");
-register("Jobhiho", 18);
+// register("Kaif", 22, "male");
+// register("Jobhiho", 18);
+
+
+// =================== Rest Parameters ================
+
+// ... rest
+
+// function allFriends(...arr: string[]){
+//     console.log(arr);
+// }
+
+// allFriends("Basit", "Shayan", "Ali", "Ahmed", "Afnan", "Murtaza");
+
+
+// function showAll(...arr: any[]){
+//     console.log(arr);
+// }
+
+// showAll("Orange", 200232, true);

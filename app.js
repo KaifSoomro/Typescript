@@ -92,9 +92,23 @@ Object.defineProperty(exports, "__esModule", { value: true });
 //   console.log("Hello", arg);
 // });
 // ================= Optional and Default parameters =============
-function register(username, age, gender = "Not to be Disclosed.") {
-    console.log(username, age, gender);
+// function register(
+//   username: string,
+//   age: number,
+//   gender: string = "Not to be Disclosed.",
+// ) {
+//   console.log(username, age, gender);
+// }
+// register("Kaif", 22, "male");
+// register("Jobhiho", 18);
+// =================== Rest Parameters ================
+// ... rest
+// function allFriends(...arr: string[]){
+//     console.log(arr);
+// }
+// allFriends("Basit", "Shayan", "Ali", "Ahmed", "Afnan", "Murtaza");
+function showAll(...arr) {
+    console.log(arr);
 }
-register("Kaif", 22, "male");
-register("Jobhiho", 18);
+showAll("Orange", 200232, true);
 //# sourceMappingURL=app.js.map
