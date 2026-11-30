@@ -168,12 +168,26 @@
 
 // ================ Generics Function ==============
 
-function sum<T>(a: T, b: number) {
-  if (typeof a === "number" && typeof b === "number") {
-    console.log("Sum of", a, "and", b, "is: ", a + b);
-  } else {
-    console.log("First argument must be a number: ", a);
-  }
+// function sum<T>(a: T, b: number) {
+//   if (typeof a === "number" && typeof b === "number") {
+//     console.log("Sum of", a, "and", b, "is: ", a + b);
+//   } else {
+//     console.log("First argument must be a number: ", a);
+//   }
+// }
+
+// sum<string>("kaif", 20);
+
+// ================== Generic Interfaces ==================
+
+interface User<T> {
+  name: string;
+  age: number;
+  _id: T;
 }
 
-sum<string>("kaif", 20);
+function getUser(obj: User<number>) {
+    obj._id.toExponential
+}
+
+getUser({ name: "kaif", age: 22, _id: 28374 });
