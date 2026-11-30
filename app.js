@@ -85,10 +85,16 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // class Jazzcash extends Payment {
 // }
 // =================== Functions =================
-function like(_user, userId, cb) {
-    cb("Kaif");
+// function like(_user: string, userId: number, cb: (arg: string) => void) {
+//   cb("Kaif");
+// }
+// like("kaif", 203924521, (arg: string) => {
+//   console.log("Hello", arg);
+// });
+// ================= Optional and Default parameters =============
+function register(username, age, gender = "Not to be Disclosed.") {
+    console.log(username, age, gender);
 }
-like("kaif", 203924521, (arg) => {
-    console.log("Hello", arg);
-});
+register("Kaif", 22, "male");
+register("Jobhiho", 18);
 //# sourceMappingURL=app.js.map

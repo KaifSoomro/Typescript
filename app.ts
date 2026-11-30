@@ -129,10 +129,23 @@
 
 // =================== Functions =================
 
-function like(_user: string, userId: number, cb: (arg: string) => void) {
-  cb("Kaif");
+// function like(_user: string, userId: number, cb: (arg: string) => void) {
+//   cb("Kaif");
+// }
+
+// like("kaif", 203924521, (arg: string) => {
+//   console.log("Hello", arg);
+// });
+
+// ================= Optional and Default parameters =============
+
+function register(
+  username: string,
+  age: number,
+  gender: string = "Not to be Disclosed.",
+) {
+  console.log(username, age, gender);
 }
 
-like("kaif", 203924521, (arg: string) => {
-  console.log("Hello", arg);
-});
+register("Kaif", 22, "male");
+register("Jobhiho", 18);
