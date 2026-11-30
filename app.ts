@@ -73,7 +73,6 @@
 //   admin: true,
 // });
 
-
 // ============= Type Aliases ============
 
 // type value = number;
@@ -86,9 +85,7 @@
 
 // function abcd(obj: value){
 
- 
 // }
-
 
 // =========== Intersection types ===========
 
@@ -122,10 +119,20 @@
 
 // ================= Abstraction =============
 
-class Payment {
-    constructor(protected amount: number, private account: number) {}
+// class Payment {
+//     constructor(protected amount: number, private account: number) {}
+// }
+
+// class Jazzcash extends Payment {
+
+// }
+
+// =================== Functions =================
+
+function like(_user: string, userId: number, cb: (arg: string) => void) {
+  cb("Kaif");
 }
 
-class Jazzcash extends Payment {
-    
-}
+like("kaif", 203924521, (arg: string) => {
+  console.log("Hello", arg);
+});

@@ -68,19 +68,27 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // function abcd(obj: Admin) {
 // }
 // ================== Classes and Objects ==================
-class Car {
-    _name;
-    constructor(_name) {
-        this._name = _name;
-    }
-    get name() {
-        return this._name;
-    }
-    set name(value) {
-        this._name = value;
-    }
+// class Car {
+//     constructor(public _name: string){}
+//     get name(){
+//         return this._name;
+//     }
+//     set name(value: string){
+//         this._name = value;
+//     }
+// }
+// let c1 = new Car("hey");
+// ================= Abstraction =============
+// class Payment {
+//     constructor(protected amount: number, private account: number) {}
+// }
+// class Jazzcash extends Payment {
+// }
+// =================== Functions =================
+function like(_user, userId, cb) {
+    cb("Kaif");
 }
-let c1 = new Car("hey");
-c1.name = "kaif";
-console.log(c1.name);
+like("kaif", 203924521, (arg) => {
+    console.log("Hello", arg);
+});
 //# sourceMappingURL=app.js.map
